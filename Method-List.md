@@ -168,7 +168,7 @@ public:PanelsState( panels, keyboard_state, mouse_state )
     @param (Boolean) keyboard_state - Keyboard activity status
     @param (Boolean) mouse_state - Mouse activity status
 --]]
-public:PanelAllState( keyboard_state, mouse_state, ignorePanels )
+public:PanelAllState( keyboard_state, mouse_state )
 ```
 
 ```lua
