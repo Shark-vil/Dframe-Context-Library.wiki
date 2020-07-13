@@ -1,5 +1,5 @@
-```lua
 ## Works without problems
+```lua
 concommand.Add("golosovaniye", function()
     local PanelManager = DFCL:New( "InfoPanelTest" )    -- Creating a Class Object
     PanelManager:AddMouseClickListener()                -- Mouse listener activation
