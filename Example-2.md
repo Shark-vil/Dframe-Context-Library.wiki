@@ -1,3 +1,4 @@
+## It works, but there are problems with the header of the DFrame
 ```lua
 concommand.Add("enter_the_locker_room_2", function()
     local InfoPanel = vgui.Create( "DFrameContext" )
