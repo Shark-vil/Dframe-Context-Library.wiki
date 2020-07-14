@@ -23,3 +23,6 @@ PANEL:GetPanelManager()
 --]]
 PANEL:Destruct()
 ```
+
+Source - https://github.com/Shark-vil/Dframe-Context-Library/blob/master/lua/autorun/client/dfcl_dframe_context.lua
+Example - https://github.com/Shark-vil/Dframe-Context-Library/blob/master/lua/autorun/client/dfcl_demo2.lua
