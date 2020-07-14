@@ -79,6 +79,58 @@ public:RemovePanel( panel )
 ```lua
 --[[
     Description:
+    Adds focus tracking for a panel group with the specified name.
+    If the context menu closes, the focus will return, provided that it was previously.
+    --------------
+    @param (String) panelName - Panel name (Example: "DTextEntry")
+--]]
+public:AddFocusName( panelName )
+```
+
+```lua
+--[[
+    Description:
+    Deletes focus tracking for a panel group.
+    --------------
+    @param (String) panelName - Panel name (Example: "DTextEntry")
+--]]
+public:RemoveFocusName( panelName )
+```
+
+```lua
+--[[
+    Description:
+    Adds focus tracking for a panel. If the context menu closes,
+        the focus will return, provided that it was previously.
+    --------------
+    @param (Panel) panel - A panel object
+--]]
+public:AddFocusPanel( panel )
+```
+
+```lua
+--[[
+    Description:
+    Deletes focus tracking for a panel.
+    --------------
+    @param (Panel) panel - A panel object
+--]]
+public:RemoveFocusPanel( panel )
+```
+
+```lua
+--[[
+    Description:
+    Forcibly trying to set focus on the panel.
+    --------------
+    @param (Panel) panel - A panel object
+--]]
+public:SetFocusPanel( panel )
+```
+
+```lua
+--[[
+    Description:
     Adds a panel to the ignore list.
     --------------
     @param (Panel) panel - A panel object
@@ -174,6 +226,14 @@ public:PanelAllState( keyboard_state, mouse_state )
 ```lua
 --[[
     Description:
+    Resets the state of panels.
+--]]
+public:PanelStateReset()
+```
+
+```lua
+--[[
+    Description:
     Returns the status of the context menu.
     --------------
     @return (Boolean) - Will return true if the context menu is open
@@ -187,6 +247,16 @@ public:ContextMenuIsOpen()
     Destroys an object of a class and its dependencies.
 --]]
 public:Destruct()
+```
+
+```lua
+--[[
+    Description:
+    Calls the destruction method if the menu does not exist.
+    --------------
+    @return (Boolean) - Will return the true in case of destruction
+--]]
+public:DestructInvalidMenu()
 ```
 
 ```lua
