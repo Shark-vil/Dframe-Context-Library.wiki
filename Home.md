@@ -1,6 +1,6 @@
 [Method-List](https://github.com/Shark-vil/Dframe-Context-Library/wiki/Method-List)
 
-[DFrameContext Method List](https://github.com/Shark-vil/Dframe-Context-Library/wiki/DFrameContext-Methods)
+[DFrameContext Method-List](https://github.com/Shark-vil/Dframe-Context-Library/wiki/DFrameContext-Methods)
 
 [Example](https://github.com/Shark-vil/Dframe-Context-Library/wiki/Example)
 
