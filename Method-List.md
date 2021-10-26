@@ -213,7 +213,7 @@ public:PanelsState( panels, keyboard_state, mouse_state )
 ```
 
 ```lua
--[[
+--[[
     Description:
     Sets the state for all panels.
     --------------
